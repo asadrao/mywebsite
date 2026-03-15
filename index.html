@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Consulting Group</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">Apex<span>Consulting</span></a>
+      <ul class="nav__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--outline">Get in Touch</a>
+      <button class="nav__toggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__content">
+      <span class="hero__eyebrow">Trusted by Fortune 500 Companies</span>
+      <h1 class="hero__title">Strategy That<br /><em>Drives Results</em></h1>
+      <p class="hero__subtitle">
+        We partner with ambitious organisations to solve complex problems,
+        unlock growth, and build lasting competitive advantage.
+      </p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn btn--primary">Start a Conversation</a>
+        <a href="#services" class="btn btn--ghost">Our Services</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num">200+</span>
+          <span class="stat__label">Projects Delivered</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">98%</span>
+          <span class="stat__label">Client Satisfaction</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num">15+</span>
+          <span class="stat__label">Years of Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">What We Do</span>
+        <h2 class="section-title">Our Core Services</h2>
+        <p class="section-subtitle">
+          Comprehensive solutions tailored to your organisation's unique challenges and goals.
+        </p>
+      </div>
+      <div class="services__grid">
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="48" height="48" rx="12" fill="currentColor" opacity="0.1"/>
+              <path d="M14 34V22M22 34V14M30 34V26M38 34V18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Strategic Advisory</h3>
+          <p class="card__body">
+            Executive-level counsel to shape corporate strategy, evaluate market opportunities,
+            and align your organisation for long-term growth and resilience.
+          </p>
+          <ul class="card__list">
+            <li>Market Entry &amp; Expansion</li>
+            <li>M&amp;A Due Diligence</li>
+            <li>Competitive Positioning</li>
+          </ul>
+          <a href="#contact" class="card__link">Learn More &rarr;</a>
+        </div>
+
+        <div class="card card--featured">
+          <div class="card__badge">Most Popular</div>
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="48" height="48" rx="12" fill="currentColor" opacity="0.15"/>
+              <circle cx="24" cy="20" r="6" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M12 38c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Organisational Transformation</h3>
+          <p class="card__body">
+            End-to-end change management programmes that restructure operations,
+            embed new capabilities, and position your people for the future of work.
+          </p>
+          <ul class="card__list">
+            <li>Operating Model Design</li>
+            <li>Change Management</li>
+            <li>Leadership Development</li>
+          </ul>
+          <a href="#contact" class="card__link">Learn More &rarr;</a>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="48" height="48" rx="12" fill="currentColor" opacity="0.1"/>
+              <rect x="10" y="14" width="28" height="20" rx="3" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M18 28l4-4 4 4 6-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Digital &amp; Technology</h3>
+          <p class="card__body">
+            Pragmatic technology strategy and implementation to accelerate
+            digital transformation, modernise systems, and harness data as a strategic asset.
+          </p>
+          <ul class="card__list">
+            <li>Digital Roadmapping</li>
+            <li>Data &amp; Analytics Strategy</li>
+            <li>Technology Selection</li>
+          </ul>
+          <a href="#contact" class="card__link">Learn More &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__text">
+        <span class="section-eyebrow">About Us</span>
+        <h2 class="section-title">Built on Trust.<br />Driven by Impact.</h2>
+        <p>
+          Founded in 2009, Apex Consulting Group has grown from a boutique advisory firm into a
+          global partner of choice for organisations navigating complex transformation.
+          Our multidisciplinary teams bring together deep industry knowledge, analytical rigour,
+          and a relentless focus on delivering measurable outcomes.
+        </p>
+        <p>
+          We believe great consulting is built on honest relationships — we tell you what you need
+          to hear, not just what you want to hear.
+        </p>
+        <a href="#contact" class="btn btn--primary">Work With Us</a>
+      </div>
+      <div class="about__image">
+        <div class="about__image-inner">
+          <div class="about__blob"></div>
+          <div class="about__card-float about__card-float--1">
+            <span class="about__card-num">$2.4B</span>
+            <span class="about__card-text">Value created for clients</span>
+          </div>
+          <div class="about__card-float about__card-float--2">
+            <span class="about__card-num">40+</span>
+            <span class="about__card-text">Industries served</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info">
+        <span class="section-eyebrow section-eyebrow--light">Contact Us</span>
+        <h2 class="section-title section-title--light">Let's Talk About<br />Your Next Challenge</h2>
+        <p class="contact__desc">
+          Fill out the form and one of our senior consultants will be in touch within one business day.
+        </p>
+        <div class="contact__details">
+          <div class="contact__detail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+            <span>hello@apexconsulting.com</span>
+          </div>
+          <div class="contact__detail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.06 1.18 2 2 0 012.05 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+            <span>+1 (800) 555-0199</span>
+          </div>
+          <div class="contact__detail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>1 World Trade Center, New York, NY 10007</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="form" id="contactForm" novalidate>
+        <div class="form__row">
+          <div class="form__group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" name="firstName" placeholder="Jane" required />
+          </div>
+          <div class="form__group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Smith" required />
+          </div>
+        </div>
+        <div class="form__group">
+          <label for="email">Business Email</label>
+          <input type="email" id="email" name="email" placeholder="jane@company.com" required />
+        </div>
+        <div class="form__group">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" placeholder="Acme Corp" />
+        </div>
+        <div class="form__group">
+          <label for="service">Service of Interest</label>
+          <select id="service" name="service">
+            <option value="" disabled selected>Select a service…</option>
+            <option>Strategic Advisory</option>
+            <option>Organisational Transformation</option>
+            <option>Digital &amp; Technology</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form__group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your challenge or goal…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        <p class="form__notice">We respect your privacy. Your information will never be shared.</p>
+        <div class="form__success" id="formSuccess">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+          <p>Thank you! We'll be in touch within one business day.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">Apex<span>Consulting</span></a>
+        <p>Empowering leaders to make decisions with confidence.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter / X">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Strategic Advisory</a></li>
+            <li><a href="#services">Organisational Transformation</a></li>
+            <li><a href="#services">Digital &amp; Technology</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Insights</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 Apex Consulting Group. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
